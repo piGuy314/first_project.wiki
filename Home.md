@@ -1,3 +1,3 @@
 Welcome to the first_project wiki!
 Just getting started here. Learning great things through the Upskill training course.  
-Learning a new language (Ruby) and also applying the Rails framework through a virtual computer, Cloud 9. Just reviewed accessing the bootstrap library and importing Google fonts into a style sheet. Getting access to Linux commands and using the terminal as well as an understanding of Git through push requests.  
+Learning a new language (Ruby) and also applying the Rails framework through a virtual computer (Cloud 9). Just reviewed accessing the bootstrap library and importing Google fonts into a style sheet. Getting access to Linux commands and using the terminal as well as an understanding of Git through push requests.  
